@@ -87,7 +87,7 @@ export default function Contact() {
             <div className="mt-8 p-6 bg-white/10 rounded-2xl backdrop-blur-sm">
               <div className="text-3xl font-bold text-accent-light mb-1">2,900 &#8362; לחודש</div>
               <p className="text-white/70 text-sm">
-                מרוהטת חלקית | לא כולל חשמל ומיסי ועד
+                מרוהטת חלקית | לא כולל חשמל לפי מונה, מים (כ־75 &#8362; לחודש לאדם בשימוש סביר) ומיסי יישוב (140 &#8362; לחודש)
               </p>
             </div>
           </div>
